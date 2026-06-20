@@ -1,0 +1,29 @@
+Package: supplystat
+Type: Package
+Title: Statistical Demand Forecasting and Inventory Optimization
+Version: 1.0.1
+Authors@R: person("Supply", "Stat", email = "supplystat@example.com", role = c("aut", "cre"))
+Description: A demand forecasting and inventory optimization toolkit for supply chain
+    analysts. Takes weekly product sales history and returns ensemble forecasts with
+    bootstrap probability intervals, simulation-based safety stock levels, k-means
+    demand segmentation, and rolling-origin cross-validation. Central techniques include
+    gradient descent (ensemble weight optimization), Monte Carlo simulation (safety stock),
+    k-means clustering (SKU segmentation), and time-series cross-validation (forecast
+    evaluation). All functions operate on the built-in sku_demand dataset requiring no
+    external data or API connections.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.0.0)
+Imports:
+    forecast,
+    stats,
+    shiny,
+    bslib
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+RoxygenNote: 7.3.3
+Config/testthat/edition: 3

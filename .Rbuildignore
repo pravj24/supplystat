@@ -1,0 +1,6 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^data-raw$
+^runme\.R$
+^\.lintr$
+^supplystat_final_release$

@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+*.tar.gz
+*.Rcheck/
+
+supplystat.Rcheck/
