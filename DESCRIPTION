@@ -2,7 +2,7 @@ Package: supplystat
 Type: Package
 Title: Statistical Demand Forecasting and Inventory Optimization
 Version: 1.0.1
-Authors@R: person("Supply", "Stat", email = "supplystat@example.com", role = c("aut", "cre"))
+Author: Praval Venkata Shiv Sai Jiddu
 Description: A demand forecasting and inventory optimization toolkit for supply chain
     analysts. Takes weekly product sales history and returns ensemble forecasts with
     bootstrap probability intervals, simulation-based safety stock levels, k-means
